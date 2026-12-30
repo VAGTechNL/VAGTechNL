@@ -1,73 +1,17 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/header-mobile.svg?v=19">
-    <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/header.svg?v=19" alt="VAGTechNL - premium technical automotive community, knowledge and tooling platform" width="100%" />
-  </picture>
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/hero-mobile.webp">
+  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/hero.webp" alt="VAGTechNL, premium VAG technology and retrofits" width="100%">
+</picture>
+
+### Diagnostics, coding and OEM retrofits for Volkswagen Group cars
+
+I work on the electronics in these cars and research how their modules behave. Based in the Netherlands.
 
 <p align="center">
-  <strong>Engineering first. Evidence over assumptions.</strong><br />
-  Forum-first community, durable technical knowledge and tooling for Volkswagen Group enthusiasts.
+  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/diagnostics.webp" alt="Diagnostics: find the cause first, then replace parts" width="49%">
+  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/coding.webp" alt="Coding: switch functions on, or change how they work" width="49%">
+  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/retrofits.webp" alt="OEM retrofits: original equipment your car left the factory without" width="49%">
+  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/research.webp" alt="Module research: work out what a control unit does, and write it down" width="49%">
 </p>
 
-<a name="projects"></a>
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/projects-mobile.svg?v=13">
-    <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/projects.svg?v=13" alt="VAGTechNL platform systems: Forum, Knowledge Base, CodeGarage, Garage and Tools" width="100%" />
-  </picture>
-</p>
-
-<a name="technical-flow"></a>
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/technical-flow-mobile.svg?v=13">
-    <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/technical-flow.svg?v=13" alt="VAGTechNL evidence-first technical method" width="100%" />
-  </picture>
-</p>
-
-<a name="principles"></a>
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/principles-mobile.svg?v=13">
-    <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/principles.svg?v=13" alt="VAGTechNL engineering principles" width="100%" />
-  </picture>
-</p>
-
-<a name="stack"></a>
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/stack-mobile.svg?v=13">
-    <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/stack.svg?v=13" alt="VAGTechNL current software foundation and automotive technical domains" width="100%" />
-  </picture>
-</p>
-
-<a name="metrics"></a>
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/metrics-mobile.svg?v=13">
-    <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/metrics.svg?v=13" alt="VAGTechNL public GitHub profile telemetry, refreshed daily" width="100%" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <sub><strong>VAGTechNL</strong> · Technical community platform for VAG forums, knowledge and tooling.</sub>
-</p>
-
-<p align="center">
-  <sub><strong>NAVIGATION</strong>&nbsp;·&nbsp;
-  <a href="https://github.com/VAGTechNL/VAGTechNL/blob/main/README.md#projects">Platform</a>&nbsp;·&nbsp;
-  <a href="https://github.com/VAGTechNL/VAGTechNL/blob/main/README.md#technical-flow">Method</a>&nbsp;·&nbsp;
-  <a href="https://github.com/VAGTechNL/VAGTechNL/blob/main/README.md#principles">Principles</a>&nbsp;·&nbsp;
-  <a href="https://github.com/VAGTechNL/VAGTechNL/blob/main/README.md#stack">Foundation</a>&nbsp;·&nbsp;
-  <a href="https://github.com/VAGTechNL/VAGTechNL/blob/main/README.md#metrics">Metrics</a>&nbsp;·&nbsp;
-  <a href="https://github.com/VAGTechNL">Top ↑</a></sub>
-</p>
-
-<p align="center">
-  <sub>Forum-first · Evidence-driven · Reversible by default · Unknown stays unknown</sub><br />
-  <sub>Technical information is context-dependent. Verify source, revision and vehicle configuration.</sub><br />
-  <sub>© 2026 VAGTechNL · For Drivers | By Enthusiasts</sub>
-</p>
+**Backup first, change second.** Claims follow source and proof, and if something is unknown, I say so. What works on one car may not work on another, so check the vehicle, part number and software version first.
