@@ -1,17 +1,19 @@
+**VAGTechNL is where cars and software meet.** The focus is on the technology inside Volkswagen, Audi, SEAT, Škoda and CUPRA models, from the display in the dashboard to the electronics behind it.
+
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/hero-mobile.webp">
-  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/hero.webp" alt="VAGTechNL, premium VAG technology and retrofits" width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/topics-mobile.webp">
+  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/topics.webp" alt="Topics: infotainment, control units, retrofits and software" width="100%">
 </picture>
 
-### Diagnostics, coding and OEM retrofits for Volkswagen Group cars
+### The idea behind it
 
-I work on the electronics in these cars and research how their modules behave. Based in the Netherlands.
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/approach-mobile.webp">
+  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/approach.webp" alt="True to the original: new functions should look and feel as if they came with the car. Built with care: design, function and stability receive the same attention. Shared when ready: projects appear here once they are stable and documented." width="100%">
+</picture>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/diagnostics.webp" alt="Diagnostics: find the cause first, then replace parts" width="49%">
-  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/coding.webp" alt="Coding: switch functions on, or change how they work" width="49%">
-  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/retrofits.webp" alt="OEM retrofits: original equipment your car left the factory without" width="49%">
-  <img src="https://raw.githubusercontent.com/VAGTechNL/VAGTechNL/main/assets/research.webp" alt="Module research: work out what a control unit does, and write it down" width="49%">
-</p>
+### Legal notice
 
-**Backup first, change second.** Claims follow source and proof, and if something is unknown, I say so. What works on one car may not work on another, so check the vehicle, part number and software version first.
+<sub>VAGTechNL is independent and is not affiliated with, authorised by or endorsed by Volkswagen AG or its group brands. Brand and product names are the property of their respective owners and are used for identification only.</sub>
+
+<sub>Nothing is offered for sale through this profile. Information and software are provided as is, without warranty of any kind. To the extent permitted by law, use is at your own risk.</sub>
